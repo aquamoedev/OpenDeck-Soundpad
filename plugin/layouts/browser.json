@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+  "id": "com.local.soundpad.browser",
+  "items": [
+    {
+      "key": "title", "type": "text", "rect": [4, 4, 192, 40],
+      "alignment": "center", "font": { "size": 18, "weight": 500 }, "text-overflow": "ellipsis"
+    },
+    {
+      "key": "value", "type": "text", "rect": [4, 46, 192, 50],
+      "alignment": "center", "font": { "size": 23, "weight": 600 }, "text-overflow": "ellipsis"
+    },
+    { "key": "screen", "type": "pixmap", "rect": [0, 0, 200, 100], "zOrder": 1 }
+  ]
+}

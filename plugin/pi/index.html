@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>指定 Soundpad 音效</title>
+  <link rel="stylesheet" href="inspector.css">
+  <script defer src="inspector.js"></script>
+</head>
+<body>
+  <main>
+    <label for="category">分类</label>
+    <select id="category" disabled><option>等待读取分类</option></select>
+    <label for="sound">音效</label>
+    <select id="sound" disabled><option>请先选择分类</option></select>
+    <div class="binding">
+      <span class="label">当前绑定</span>
+      <strong id="binding">尚未绑定音效</strong>
+      <span id="path" dir="auto"></span>
+    </div>
+    <p id="status" role="status">正在连接 OpenDeck…</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+  "UUID": "com.local.soundpad",
+  "Name": "Soundpad",
+  "Author": "Local Audio Tools",
+  "Description": "用旋钮浏览本机 Soundpad 的分类和音效，或用按键播放指定音效。",
+  "Version": "1.0.0",
+  "SDKVersion": 2,
+  "Software": { "MinimumVersion": "6.0" },
+  "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+  "Icon": "icons/plugin",
+  "Category": "Soundpad",
+  "CategoryIcon": "icons/category",
+  "CodePath": "SoundpadDeck.exe",
+  "CodePathWin": "SoundpadDeck.exe",
+  "CodePaths": { "x86_64-pc-windows-msvc": "SoundpadDeck.exe" },
+  "Actions": [
+    {
+      "UUID": "com.local.soundpad.category",
+      "Name": "选择分类",
+      "Icon": "icons/folder-list",
+      "Tooltip": "旋转以切换 Soundpad 分类。",
+      "Controllers": ["Encoder"],
+      "Encoder": {
+        "layout": "layouts/browser.json",
+        "TriggerDescription": { "Rotate": "切换分类", "Push": "播放当前音效" }
+      },
+      "SupportedInMultiActions": false,
+      "States": [{ "Image": "icons/folder" }]
+    },
+    {
+      "UUID": "com.local.soundpad.sound",
+      "Name": "选择音效",
+      "Icon": "icons/sound-list",
+      "Tooltip": "旋转以选择当前分类中的音效。",
+      "Controllers": ["Encoder"],
+      "Encoder": {
+        "layout": "layouts/browser.json",
+        "TriggerDescription": { "Rotate": "切换音效", "Push": "播放当前音效" }
+      },
+      "SupportedInMultiActions": false,
+      "States": [{ "Image": "icons/sound" }]
+    },
+    {
+      "UUID": "com.local.soundpad.play",
+      "Name": "播放指定音效",
+      "Icon": "icons/play-list",
+      "Tooltip": "按下时播放在属性页中选择的音效。",
+      "Controllers": ["Keypad"],
+      "PropertyInspectorPath": "pi/index.html",
+      "SupportedInMultiActions": false,
+      "States": [{ "Image": "icons/play", "TitleAlignment": "bottom", "FontSize": "11" }]
+    }
+  ]
+}
